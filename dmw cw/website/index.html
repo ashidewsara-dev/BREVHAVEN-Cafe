@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop Website</title>
+    <!-- Link to Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" 
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Modern Coffee Shop -->
+    <header>
+    <div class ="container header-container">
+        <a href="#" class="logo">
+            <!-- now inserting coffee cup icon here -->
+             <i class="fa-solid fa-mug-hot logo-icon"></i>
+            <div class ="logo-text">Brew<span>Haven</span></div>
+        
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#locations">Locations</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </nav>
+
+           <a href="login.html" class="login-btn">Login</a>
+           <a href="order.html" class ="order-online">Order Online</a>
+
+    </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+    <div class="hero-container">
+        
+        <!-- LEFT CONTENT -->
+        <div class="hero-content">
+            <div class="hero-subtitle">
+                <i class="fa-solid fa-seedling"></i>
+                Ethically Sourced Beans
+            </div>
+
+            <h1 class="hero-title">
+                Artisan Coffee <br>
+                <span>Crafted with Passion</span>
+            </h1>
+
+            <p class="hero-text">
+                Discover single-origin coffees roasted to perfection in small batches 
+                for exceptional flavor. Experience the journey from bean to cup 
+                with our master roasters.
+            </p>
+
+            <div class="hero-btns">
+                <a href="#products" class="btn btn-primary">Explore Our Blends</a>
+                <a href="#locations" class="btn btn-secondary">Visit Our Cafe</a>
+            </div>
+        </div>
+
+        <!-- RIGHT IMAGE -->
+        <div class="hero-image">
+            <img src="download (14).jpeg" alt="Coffee Image">
+        </div>
+
+    </div>
+</section>
+
+    <!--Product Section-->
+    <section class ="products" id ="products">
+        <div class="container">
+            <div class="section-header">
+                <div class ="section-subtitle">Our Selection</div>
+                <h2 class="section-title">Signature Coffee Blends</h2>
+                <p class="section-desc">Each batch is carefully roasted to highlight the unique characteristics of the beans.</p>
+            </div>
+
+            <div class ="product-grid">
+            <div class ="product-card">
+                <div class = "product-img">
+                    <img src ="Dia perfeito.jpeg" alt ="Cappuccino">
+                </div>
+                <div class ="product-info">
+                    <div class = "product-tag">BESTSELLER</div>
+                    <h3 class ="product-title">Cappuccino</h3>
+                    <p class ="product-desc">Floral notes with bright citrus acidity and a tea-like roast.</p>
+                            <div class ="product-footer">
+                                <div class ="product-price">$12.99 </div>
+                                <div class ="rating">
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star-half-stroke"></i>
+                                </div>
+                            </div>
+                </div>
+            </div>
+            
+            <div class = "product-card">
+                <div class = "product-img">
+                <img src ="download (15).jpeg" alt="Colombian Supremo">
+                </div>
+                <div class = "product-info">
+                    <h3 class = "product-title">Colombian Supremo</h3>
+                    <p class = "product-desc">Rich caramel sweetness with nutty undertones and balanced acidity.
+                        Medium roast.</p>   
+                    <div class = "product-footer">
+                        <div class = "product-price">$10.99</div>
+                        <div class = "rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class ="product-card">
+                <div class ="product-img">
+                    <img src ="Flaky croissants.jpeg" alt="Dark Roast Espresso">
+                </div>
+                <div class="product-info">
+                    <div class="product-tag">NEW</div>
+                    <h3 class="product-title">Dark Roast Espresso</h3>
+                    <p class="product-desc">Bold and intense with smoky undertones and a lingering finish.
+                        Perfect for espresso lovers.</p>
+                    <div class="product-footer">
+                        <div class="product-price">$11.99</div>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>  
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">Our Legacy</div>
+                <h2 class="section-title">About BrewHaven</h2>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        BrewHaven Colombo is one of the oldest coffee houses in Sri Lanka. 
+                        BrewHaven is well known for emphasizing on serving quality coffee all the time. 
+                        We currently have 18 branches and is growing rapidly.
+                    </p>
+                    
+                    <h3>Our Coffee Story</h3>
+                    <p>
+                        BrewHaven is yet another venture from the Sri Lankan entrepreneur and 
+                        E-Commerce Guru Dulith Herath. BrewHaven came into existence mainly because 
+                        of his addiction to coffee, any workaholic would agree and bear witness to a 
+                        condition called "Procaffeinating" - the tendency to not start anything without a cup of coffee.
+                    </p>
+                    
+                    <p>
+                        BrewHaven is a startup which was created to cater to the true authentic 
+                        coffee shop experience, by emphasizing on the high-quality coffee, which we 
+                        have not compromised whatever the situation we faced. The true reason for the 
+                        success of BrewHaven is its work force, some employees being a part of the 
+                        BrewHaven team since its inception, we at BrewHaven appreciate all employees starting 
+                        from the security.
+                    </p>
+                    
+                    <p>
+                        With our humble beginnings at BrewHaven Jawatte, throughout these five years 
+                        BrewHaven has grown strength to strength expanding our branches to Barns Place, 
+                        Nawala, Bambalapitiya, Kandy, Mount Lavinia, Nugegoda, Palawaththa, Peradeniya, 
+                        Ambuluwawa...
+                    </p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <i class="fa-solid fa-shop"></i>
+                            <div class="stat-number">18+</div>
+                            <div class="stat-label">Branches</div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fa-solid fa-mug-hot"></i>
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fa-solid fa-users"></i>
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Dedicated Staff</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="BrewHaven Coffee Shop Interior">
+                    <div class="image-overlay">
+                        <i class="fa-solid fa-heart"></i>
+                        <p>Serving Since 2018</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations Section -->
+    <section class="locations" id="locations">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">Find Us</div>
+                <h2 class="section-title">Our Locations</h2>
+                <p class="section-desc">Visit one of our cozy cafes for the perfect coffee experience.</p>
+            </div>
+            
+            <div class="locations-grid">
+                <div class="location-card">
+                    <div class="location-img">
+                        <img src="download (14).jpeg" alt="Downtown Cafe">
+                    </div>
+                    <div class="location-info">
+                        <h3>Downtown Cafe</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Main Street, Colombo</p>
+                        <p><i class="fas fa-clock"></i> Mon-Sun: 7am - 10pm</p>
+                        <p><i class="fas fa-phone"></i> (011) 234-5678</p>
+                    </div>
+                </div>
+                
+                <div class="location-card">
+                    <div class="location-img">
+                        <img src="#coffee_.jpeg" alt="Kandy Branch">
+                    </div>
+                    <div class="location-info">
+                        <h3>Kandy Branch</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 456 Temple Road, Kandy</p>
+                        <p><i class="fas fa-clock"></i> Mon-Sun: 8am - 9pm</p>
+                        <p><i class="fas fa-phone"></i> (081) 234-5678</p>
+                    </div>
+                </div>
+                
+                <div class="location-card">
+                    <div class="location-img">
+                        <img src="Muebles de cena modernas y elegantes para interiores.jpeg" alt="Beach View Cafe">
+                    </div>
+                    <div class="location-info">
+                        <h3>Mount Lavinia</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 789 Beach Road, Mount Lavinia</p>
+                        <p><i class="fas fa-clock"></i> Mon-Sun: 6am - 11pm</p>
+                        <p><i class="fas fa-phone"></i> (011) 345-6789</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">Get in Touch</div>
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-desc">Have questions? We'd love to hear from you.</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Address</h3>
+                            <p>123 Brew Street, Colombo 07, Sri Lanka</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+94 (011) 234-5678</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@brewhaven.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Opening Hours</h3>
+                            <p>Monday - Sunday: 7:00 AM - 10:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section --> 
+   <footer class="footer">
+    <div class="container footer-content">
+
+        <!-- About Column -->
+        <div class="footer-column">
+            <h3>About BrewHaven</h3>
+            <p>
+                Artisan coffee roasters dedicated to quality, sustainability, and the perfect cup.
+            </p>
+
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-pinterest"></i></a>
+            </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#locations">Locations</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-column">
+            <h3>Contact Us</h3>
+            <ul class="footer-links">
+                <li><i class="fas fa-map-marker-alt"></i> 123 Brew St, Colombo 07</li>
+                <li><i class="fas fa-phone"></i> +94 (011) 234-5678</li>
+                <li><i class="fas fa-envelope"></i> info@brewhaven.com</li>
+                <li><i class="fas fa-clock"></i> Mon-Sun: 7am - 10pm</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <p class="copyright">
+        © 2025 BrewHaven Coffee Roasters. All rights reserved.
+    </p>
+</footer>
+
+<!--link to javascript file-->
+<script src = "script.js"></script>    
+</body>
+</html>

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - BrewHaven</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .dashboard-container {
+            min-height: 100vh;
+            background: var(--dark-black);
+            padding-top: 100px;
+        }
+        
+        .dashboard-header {
+            background: var(--coffee-dark);
+            padding: 60px 0;
+            text-align: center;
+            border-bottom: 4px solid var(--coffee-gold);
+        }
+        
+        .welcome-message {
+            font-size: 36px;
+            color: var(--text-light);
+            margin-bottom: 15px;
+        }
+        
+        .welcome-subtitle {
+            color: var(--coffee-light);
+            font-size: 18px;
+            opacity: 0.9;
+        }
+        
+        .dashboard-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 50px 20px;
+        }
+        
+        .stats-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+        
+        .stat-card {
+            background: rgba(111, 78, 55, 0.2);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--coffee-gold);
+            background: rgba(111, 78, 55, 0.3);
+        }
+        
+        .stat-icon {
+            font-size: 40px;
+            color: var(--coffee-gold);
+            margin-bottom: 20px;
+        }
+        
+        .stat-number {
+            font-size: 36px;
+            font-weight: 700;
+            color: var(--text-light);
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            color: var(--coffee-light);
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        
+        .dashboard-card {
+            background: rgba(22, 21, 21, 0.8);
+            border-radius: 15px;
+            padding: 30px;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+        
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid rgba(212, 175, 55, 0.3);
+        }
+        
+        .card-title {
+            font-size: 22px;
+            color: var(--coffee-gold);
+            margin: 0;
+        }
+        
+        .card-action {
+            color: var(--coffee-light);
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+        
+        .card-action:hover {
+            color: var(--coffee-gold);
+        }
+        
+        .order-list {
+            list-style: none;
+        }
+        
+        .order-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .order-item:last-child {
+            border-bottom: none;
+        }
+        
+        .order-info h4 {
+            color: var(--text-light);
+            margin-bottom: 5px;
+        }
+        
+        .order-date {
+            color: var(--coffee-light);
+            font-size: 14px;
+        }
+        
+        .order-status {
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        
+        .status-completed { background: rgba(76, 175, 80, 0.2); color: #4CAF50; }
+        .status-pending { background: rgba(255, 193, 7, 0.2); color: #FFC107; }
+        .status-processing { background: rgba(33, 150, 243, 0.2); color: #2196F3; }
+        
+        .quick-actions {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        
+        .action-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 25px;
+            background: rgba(111, 78, 55, 0.2);
+            border-radius: 15px;
+            border: 2px solid transparent;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .action-btn:hover {
+            border-color: var(--coffee-gold);
+            background: rgba(111, 78, 55, 0.3);
+            transform: translateY(-5px);
+        }
+        
+        .action-icon {
+            font-size: 32px;
+            color: var(--coffee-gold);
+            margin-bottom: 15px;
+        }
+        
+        .action-label {
+            color: var(--text-light);
+            font-size: 16px;
+            font-weight: 600;
+        }
+        
+        .logout-section {
+            text-align: center;
+            padding: 40px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 40px;
+        }
+        
+        .logout-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 40px;
+            background: rgba(244, 67, 54, 0.2);
+            color: #f44336;
+            border: 2px solid #f44336;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .logout-btn:hover {
+            background: rgba(244, 67, 54, 0.3);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(244, 67, 54, 0.2);
+        }
+        
+        @media (max-width: 768px) {
+            .welcome-message {
+                font-size: 28px;
+            }
+            
+            .dashboard-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard-container">
+        <div class="dashboard-header">
+            <div class="container">
+                <h1 class="welcome-message">Welcome back, Coffee Lover!</h1>
+                <p class="welcome-subtitle">Your personalized coffee journey awaits</p>
+            </div>
+        </div>
+        
+        <div class="dashboard-content">
+            <div class="stats-cards">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-mug-hot"></i>
+                    </div>
+                    <div class="stat-number">12</div>
+                    <div class="stat-label">Cups Ordered</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="stat-number">156</div>
+                    <div class="stat-label">Reward Points</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-trophy"></i>
+                    </div>
+                    <div class="stat-number">Gold</div>
+                    <div class="stat-label">Member Tier</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-calendar-check"></i>
+                    </div>
+                    <div class="stat-number">5</div>
+                    <div class="stat-label">Upcoming Reservations</div>
+                </div>
+            </div>
+            
+            <div class="dashboard-grid">
+                <div class="dashboard-card">
+                    <div class="card-header">
+                        <h3 class="card-title">Recent Orders</h3>
+                        <a href="#" class="card-action">View All</a>
+                    </div>
+                    <ul class="order-list">
+                        <li class="order-item">
+                            <div class="order-info">
+                                <h4>Dark Roast Espresso</h4>
+                                <span class="order-date">Today, 10:30 AM</span>
+                            </div>
+                            <span class="order-status status-completed">Completed</span>
+                        </li>
+                        <li class="order-item">
+                            <div class="order-info">
+                                <h4>Cappuccino & Croissant</h4>
+                                <span class="order-date">Yesterday, 3:15 PM</span>
+                            </div>
+                            <span class="order-status status-completed">Completed</span>
+                        </li>
+                        <li class="order-item">
+                            <div class="order-info">
+                                <h4>Colombian Supremo</h4>
+                                <span class="order-date">Oct 15, 9:00 AM</span>
+                            </div>
+                            <span class="order-status status-processing">Processing</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="dashboard-card">
+                    <div class="card-header">
+                        <h3 class="card-title">Quick Actions</h3>
+                    </div>
+                    <div class="quick-actions">
+                        <a href="order.html" class="action-btn">
+                            <i class="fa-solid fa-coffee action-icon"></i>
+                            <span class="action-label">Order Coffee</span>
+                        </a>
+                        <a href="#locations" class="action-btn">
+                            <i class="fa-solid fa-map-marker-alt action-icon"></i>
+                            <span class="action-label">Find Cafe</span>
+                        </a>
+                        <a href="#products" class="action-btn">
+                            <i class="fa-solid fa-gift action-icon"></i>
+                            <span class="action-label">Rewards</span>
+                        </a>
+                        <a href="#" class="action-btn">
+                            <i class="fa-solid fa-user-gear action-icon"></i>
+                            <span class="action-label">Profile</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <h3 class="card-title">Special Offers</h3>
+                    <a href="#" class="card-action">View All Offers</a>
+                </div>
+                <div style="background: linear-gradient(135deg, var(--coffee-dark), var(--coffee-medium)); 
+                          padding: 30px; 
+                          border-radius: 10px;
+                          margin-top: 20px;">
+                    <div style="display: flex; align-items: center; gap: 20px;">
+                        <div style="font-size: 48px; color: var(--coffee-gold);">
+                            <i class="fa-solid fa-percent"></i>
+                        </div>
+                        <div>
+                            <h3 style="color: white; margin: 0 0 10px 0;">
